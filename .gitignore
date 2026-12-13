@@ -1,0 +1,7 @@
+# Only distribution documentation belongs in Git. Attach packages to GitHub Releases.
+/*
+!/.gitignore
+!/README.md
+!/README.fr.md
+!/CHANGELOG.md
+!/CHANGELOG.fr.md
