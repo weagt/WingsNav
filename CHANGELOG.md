@@ -2,6 +2,14 @@
 
 **English** · [Français](CHANGELOG.fr.md) · [Installation and usage](README.md)
 
+## 1.3.0 · macOS and Windows
+
+- **Search options** now comes before the **Search** button. The search field includes examples for a country alone and a city followed by a country.
+- WingsNav recognises country names in English and French. Searching by country alone excludes airports elsewhere with the same word in their name.
+- **Distance** includes the unit converter. The calculated route stays visible during a conversion.
+- **Airlines** lists 176 airlines in 91 countries and territories. Filter by country and search by name, ICAO code, IATA code or radio call sign. The results table is keyboard accessible.
+- The bundled OurAirports catalogue from 14 December 2026 contains 86,529 airports.
+
 ## Initial GitHub release
 
 | Platform | Version | Package |
